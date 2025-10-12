@@ -1,6 +1,7 @@
+require("dotenv").config();
 const User = require("../modal/user");
 const jwt = require("jsonwebtoken");
-const secretKey = "JSHDJHSK76S7D68S87DS8@34#%SDS2";
+const secretKey = process.env.SECRET_KEY;
 const bcrypt = require("bcrypt");
 
 const handleSignupUser = async (req, res) => {
