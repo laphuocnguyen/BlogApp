@@ -13,9 +13,10 @@ connectToDatabase(process.env.MONGODB_URI);
 const app = express();
 app.use(express.json({ limit: "20mb" }));
 
+//  i have deployed my backend and frontend on render and this i have allowed to access my api from render url
 app.use(
   cors({
-    origin: ["http://localhost:5173", "https://your-frontend.onrender.com"],
+    origin: ["http://localhost:5173", "https://blogapp-front-end.onrender.com"],
     credentials: true,
   })
 );
