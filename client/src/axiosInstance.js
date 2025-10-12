@@ -1,21 +1,22 @@
 import axios from "axios";
 
 export const axiosUser = axios.create({
-  baseURL: "http://localhost:8080/user",
+  baseURL: "https://blogapp-q5av.onrender.com/user",
+  // baseURL: "http://localhost:8080/user",
   headers: {
     "Content-Type": "application/json",
   },
 });
 
 export const axiosPost = axios.create({
-  baseURL: "http://localhost:8080/posts",
+  baseURL: "https://blogapp-q5av.onrender.com/posts",
   headers: {
     "Content-Type": "application/json",
   },
 });
 
 export const axiosComment = axios.create({
-  baseURL: "http://localhost:8080/comment",
+  baseURL: "https://blogapp-q5av.onrender.com/comment",
   headers: {
     "Content-Type": "application/json",
   },

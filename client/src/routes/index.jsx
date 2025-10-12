@@ -6,7 +6,6 @@ const Home = lazy(() => import("../pages/Home/index"));
 import ProtectedRoute from "../component/ProtectedRoute";
 import Category from "../pages/Category";
 import CreateBlog from "../pages/CreateBlog";
-import Post from "../pages/Post";
 import Blog from "../pages/Blog";
 import Profile from "../pages/Profile/index";
 import SingleCategoryList from "../pages/Category/SigleCategoryList";
@@ -51,10 +50,6 @@ const index = () => {
     {
       path: "/createblog",
       component: <CreateBlog />,
-    },
-    {
-      path: "/posts",
-      component: <Post />,
     },
     {
       path: "/profile",
